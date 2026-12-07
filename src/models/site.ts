@@ -120,7 +120,7 @@ export const constructionSite = {
     eyebrow: "04 / Votre projet commence ici",
     title: "Une idée en tête ? Parlons-en.",
     text: "Une pièce à réinventer, une maison à rénover, un besoin d’espace : racontez-nous ce que vous imaginez.",
-    region: "Rochefort & ses alentours",
+    region: "La Rochelle & ses alentours",
     note: "Les bons projets commencent par une conversation.",
     endpoint: contactEndpoint,
     form: {
